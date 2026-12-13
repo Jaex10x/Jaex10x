@@ -1,9 +1,3 @@
-# 💫 About Me:
-
-🚀 About Me<br>Hi, I'm Johnlloyd! I am an Information Student in Cebu Institute Technology - University<br><br>Here is a look at what I’m actively learning and working with:<br><br>Frontend Development (React.js, HTML, CSS): I am currently diving deep into React.js, learning how to build dynamic, component-based user interfaces, manage state efficiently, and create seamless, interactive web experiences alongside a strong foundation in modern HTML and CSS.<br><br>Backend & Databases (Spring Boot & SQL): On the server side, I am mastering Spring Boot to build scalable, production-ready REST APIs and enterprise-grade applications, while using SQL to design structured, efficient database architectures.<br><br>Cybersecurity Tools: Beyond development, I have a keen interest in security. I am actively learning to use industry-standard cybersecurity tools and frameworks to understand system vulnerabilities, practice ethical hacking, and ensure the applications I build are secure from the ground up.<br><br>Driven by curiosity and continuous learning, I love tackling complex problems—whether it’s refactoring backend logic, streamlining user interfaces, or analyzing network traffic.<br><br>
-  
-  
-
 ## 🌐 Socials:
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/johnlloyd.encierto.94) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/johnlloydencierto/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:johnlloydencierto@gmail.com)
