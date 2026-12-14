@@ -1,12 +1,28 @@
-## 🌐 Socials:
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=jaex10x&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183804694%3Fu%3Db07b279d7f4851a30360f5ee78ab96025f1aa28a%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=jaex10x&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183804694%3Fu%3Db07b279d7f4851a30360f5ee78ab96025f1aa28a%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Johnlloyd Encierto's projects" />
+</picture>
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/johnlloyd.encierto.94) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/johnlloydencierto/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:johnlloydencierto@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=jaex10x&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=jaex10x&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-  
+<a href="https://github.com/jaex10x">GitHub</a>
 
-# 💻 Tech Stack:
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=jaex10x&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=jaex10x&mode=dark&v=2026-11-11" width="100%" alt="About Johnlloyd Encierto: Information Security Associate | Fullstack Developer" />
+</picture>
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+### Up close
+
+<a href="https://github.com/Jaex10x/CyberSecurity_Keylogger"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=0&r=CyberSecurity_Keylogger&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=0&r=CyberSecurity_Keylogger&mode=dark&v=2026-11-11" width="49%" alt="CyberSecurity_Keylogger: A self keylogger use for educational purposes only" /></picture></a> <a href="https://kasalig-ai.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=1&r=Kasalig-AI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=1&r=Kasalig-AI&mode=dark&v=2026-11-11" width="49%" alt="Kasalig-AI: A Powered Assistant Customer  Support AI" /></picture></a>
+<a href="https://github.com/Jaex10x/Alastro"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=2&r=Alastro&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=2&r=Alastro&mode=dark&v=2026-11-11" width="49%" alt="Alastro: Mobile app commission" /></picture></a> <a href="https://github.com/Jaex10x/CashBuddy"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=3&r=CashBuddy&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=jaex10x&i=3&r=CashBuddy&mode=dark&v=2026-11-11" width="49%" alt="CashBuddy: " /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=jaex10x&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=jaex10x&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
